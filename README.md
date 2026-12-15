@@ -21,14 +21,21 @@
 
 문서에서 **근거를 찾는 단계**와 **찾은 근거로 답하는 단계**를 나누어 분석합니다. 실험 결과를 비교하고 품질과 지연을 함께 고려해 설계를 선택합니다.
 
-<div align="center">
+### Tech & Practice
 
-<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" />
-<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
-<img src="https://img.shields.io/badge/Ollama-2F3A4A?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
+**Language & API**  
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white) ![HTTPX](https://img.shields.io/badge/HTTPX-315C91?style=flat-square) ![asyncio](https://img.shields.io/badge/asyncio-315C91?style=flat-square)
 
-</div>
+**LLM & Fine-tuning**  
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white) ![Ollama](https://img.shields.io/badge/Ollama-2F3A4A?style=flat-square&logo=ollama&logoColor=white) ![QLoRA](https://img.shields.io/badge/QLoRA-7655A3?style=flat-square) ![PEFT](https://img.shields.io/badge/PEFT-7655A3?style=flat-square) ![Qwen](https://img.shields.io/badge/Qwen-615CED?style=flat-square) ![Gemma](https://img.shields.io/badge/Gemma-4285F4?style=flat-square)
+
+**Retrieval & Evaluation**  
+![RAG](https://img.shields.io/badge/RAG-166A70?style=flat-square) ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square) ![Hybrid Search](https://img.shields.io/badge/Hybrid_Search-166A70?style=flat-square) ![Reranking](https://img.shields.io/badge/Reranking-166A70?style=flat-square) ![Evaluation](https://img.shields.io/badge/Retrieval_Evaluation-166A70?style=flat-square)
+
+**Prompt & Tools**  
+![Function Calling](https://img.shields.io/badge/Function_Calling-496481?style=flat-square) ![JSON Schema](https://img.shields.io/badge/JSON_Schema-496481?style=flat-square) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+
+<sub>프로젝트 구현과 실험·학습에 사용한 기술입니다. 구체적인 역할과 평가 근거는 아래 프로젝트에서 확인할 수 있습니다.</sub>
 
 <br />
 
